@@ -118,12 +118,13 @@ console.log(wishlist);
 // YOUR CODE HERE:
 
 const removedItem = wishlist.pop();
-console.log(removed); // "Bose QC45"
+console.log(removedItem); // "Bose QC45"
 // ["MacBook Air", "iPad Mini"]
 //const removed = wishlist.pop();
 //console.log(`Removed: ${removed}, Remaining: ${wishlist}`);
 
 console.log(wishlist);
+
 // Exercise 3:
 // Build a "price alert" queue. Newest alerts go to the front.
 // Start with this array and add two new alerts to the FRONT:
